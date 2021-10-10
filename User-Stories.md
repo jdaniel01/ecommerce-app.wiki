@@ -1,6 +1,6 @@
 #User (logged-in/registered and logged-out/un-registered)
 ##Navbar
-As a user I will be able to:
+###As a user I will be able to:
 - log-in/register
 - search(filter) for items by the following :
    tag,
