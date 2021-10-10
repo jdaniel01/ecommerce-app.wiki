@@ -4,6 +4,15 @@
 - images
 - global metadata collections (popular items, recently purchased items, etc.)
 
+## Social Networks
+### Facebook API
+### Twitter API
+### Pintrest API
+### Instagram API
+### Amazon API
+### Google API
+- for collecting item comparison metadata.
+
 # Backend Framework
 ## PostgreSQL or other SQL-based database
 - insert reason for choice, benefits over other options, SQL over non-SQL
