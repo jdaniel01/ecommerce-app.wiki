@@ -1,4 +1,4 @@
-# User (logged-in/registered and logged-out/un-registered)
+# Unregistered User/Logged-out User
 ## Navbar
 ### As a user I will be able to:
 - log-in/register
