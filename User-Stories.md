@@ -57,6 +57,9 @@
 - log-in as different user
 - access user profile
 - access user preferences
+- save items to and remove items from the 'look at later' (LAL) list
+- select items to be compared based on: price, user reviews and pos:neg reviews, and user specifications(i.e. shipping timeframes, etc).
+- write/edit a review on items, brands and/or sellers that I've purchased from.
 
 ## Item Page
 ### While viewing an item page, I should be able to:
@@ -99,7 +102,7 @@
 - light/dark mode
 - privacy settings
 - notification settings
-- watchlist settings
+- watchlist and LAL list settings
 - purchase history settings
 - payment methods
 - public return verification settings
